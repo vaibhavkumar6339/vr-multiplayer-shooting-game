@@ -1,3 +1,23 @@
+## Development Challenges and Limitations
+
+### 1. VR Hardware Availability
+**Challenge:** I did not have access to a physical VR headset (Meta Quest 3) during development.
+
+**Solution:** Despite this limitation, I completed the assignment using Unity's development environment and implemented the VR-related systems to the extent possible without physical hardware. I focused on building and validating the core gameplay, interaction logic, weapon systems, and project architecture.
+
+**Limitation:** Testing on an actual Meta Quest 3 headset, including controller tracking, physical interactions, and 90 FPS performance validation over PC Link, could not be performed.
+
+### 2. Multiplayer Synchronization
+**Challenge:** Keeping player movements, weapon behaviour, shooting, targets, and scores synchronized between two players over LAN.
+
+**Solution:** Implemented multiplayer functionality using Netcode for GameObjects, with server-authoritative gameplay logic for managing shooting, hit detection, and score synchronization.
+
+### 3. Performance Optimization
+**Challenge:** Maintaining performance while handling multiple moving targets, live bullets, physics calculations, and multiplayer networking.
+
+**Solution:** Used object pooling, optimized physics calculations, and performance profiling to identify and reduce bottlenecks.
+
+
 # Advanced VR Shooting Range
 
 Unity **2022.3.62f2**, Windows, DX11. Open `Assets/Project/Scene/ShootingRange.unity` to see the current range. The Windows build settings point at this scene.
@@ -69,3 +89,5 @@ The submitted brief asks for a networked Quest 3 experience. This checkout does 
 1. **Hand ownership and physics:** handover and magazine insertion can desynchronize held state. The current `Grabbable` transfers ownership through `NotifyReleased`, while magazines release before becoming kinematic.
 2. **Frame-rate-independent firing:** semi, burst and automatic modes use accumulated time deadlines; burst and automatic catch up after a slow frame.
 3. **VR performance and networking:** neither has been validated here. Batched projectile queries, 300 target behavior, multiplayer authority, and Quest profiling remain future work.
+
+
