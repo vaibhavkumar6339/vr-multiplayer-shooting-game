@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa0347dcc463a324c999b02eb5402050, type: 3}
+  m_Name: PistolData
+  m_EditorClassIdentifier: 
+  weaponName: Pistol
+  fireMode: 0
+  roundsPerMinute: 300
+  burstCount: 3
+  magazineCapacity: 12
+  damage: 25
+  muzzleVelocity: 300
+  maxRange: 100
+  bulletGravityScale: 1
+  windInfluence: 1
+  recoilForce: 0.5
+  recoilRotation: 3
+  weaponWeightKg: 0.9
+  oneHandedRecoilMultiplier: 1
+  twoHandedRecoilMultiplier: 0.7
+  recoilReturnSpeed: 16
+  jamChance: 0.01

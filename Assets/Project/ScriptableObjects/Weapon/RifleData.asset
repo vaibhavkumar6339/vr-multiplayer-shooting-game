@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa0347dcc463a324c999b02eb5402050, type: 3}
+  m_Name: RifleData
+  m_EditorClassIdentifier: 
+  weaponName: Rifle
+  fireMode: 2
+  roundsPerMinute: 600
+  burstCount: 3
+  magazineCapacity: 30
+  damage: 35
+  muzzleVelocity: 800
+  maxRange: 300
+  bulletGravityScale: 1
+  windInfluence: 0.8
+  recoilForce: 0.8
+  recoilRotation: 2
+  weaponWeightKg: 3.4
+  oneHandedRecoilMultiplier: 1.15
+  twoHandedRecoilMultiplier: 0.55
+  recoilReturnSpeed: 12
+  jamChance: 0.01
